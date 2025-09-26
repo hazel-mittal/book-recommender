@@ -2,7 +2,7 @@
 
 A book recommendation system that uses semantic search, emotion analysis, and text classification to provide personalized book suggestions based on user queries, categories, and emotional tones.
 
-![Gradio Dashboard Screenshot](demo_test.png)
+![Gradio Dashboard Screenshot](assets/demo_test.png)
 
 ## 🚀 Features
 
