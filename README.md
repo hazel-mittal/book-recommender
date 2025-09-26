@@ -2,6 +2,8 @@
 
 A book recommendation system that uses semantic search, emotion analysis, and text classification to provide personalized book suggestions based on user queries, categories, and emotional tones.
 
+![Gradio Dashboard Screenshot](demo_test.png)
+
 ## 🚀 Features
 
 - **Semantic Search**: Uses sentence transformers to find books based on content similarity
@@ -35,18 +37,24 @@ The data set was cleaned and enriched to make it more useful for recommendations
 
 ```
 book-recommender/
-├── venv/
-│   ├── gradio-dashboard.py          # Main application
-│   ├── data-exploration.ipynb       # Dataset analysis
-│   ├── sentiment-analysis.ipynb     # Emotion analysis pipeline
-│   ├── text-classification.ipynb    # Category classification
-│   ├── vector-search.ipynb          # Semantic search implementation
-│   ├── books_with_emotions.csv      # Final processed dataset
-│   ├── books_with_categories.csv    # Dataset with categories
-│   ├── books_cleaned.csv            # Cleaned dataset
-│   ├── tagged_description.txt       # Processed descriptions for vector search
-│   └── cover-not-found.jpg          # Default book cover
-└── README.md
+├── assets/
+│   └── demo_test.png                # Dashboard screenshot
+├── gradio-dashboard.py              # Main application
+├── data-exploration.ipynb           # Dataset analysis
+├── sentiment-analysis.ipynb         # Emotion analysis pipeline
+├── text-classification.ipynb        # Category classification
+├── vector-search.ipynb              # Semantic search implementation
+├── books_with_emotions.csv          # Final processed dataset
+├── books_with_categories.csv        # Dataset with categories
+├── books_cleaned.csv                # Cleaned dataset
+├── tagged_description.txt           # Processed descriptions for vector search
+├── cover-not-found.jpg              # Default book cover
+├── requirements.txt                 # Python dependencies
+├── README.md                        # Project documentation
+└── venv/                           # Virtual environment (excluded from git)
+    ├── bin/                        # Python executables
+    ├── lib/                        # Installed packages
+    └── [other venv files]
 ```
 
 ## 🚀 Quick Start
